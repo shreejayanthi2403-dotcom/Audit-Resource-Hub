@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+# never commit the firm's Excel or backups
+*.xlsx
+*backup*.json
